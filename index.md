@@ -16,6 +16,8 @@ Questions, bug reports or feature ideas: **tongduoctuvien@gmail.com**
 
 Please include your macOS version and, for bugs, what you were doing when it happened.
 
+You can also send feedback from inside the app: Help › Send feedback / report a bug. It opens a message in your own Mail app; SysTidy itself sends nothing.
+
 ## Frequently asked questions
 
 **Why does SysTidy ask me to choose my Home folder?**
@@ -46,6 +48,8 @@ No. See the [Privacy Policy](privacy.html).
 SysTidy cho bạn thấy phần "System Data" màu xám trong Cài đặt › Dung lượng gồm những gì: cache, log, tệp tạm, bộ cài, công cụ lập trình, sao lưu và dữ liệu ứng dụng, kèm dung lượng, mức rủi ro và gợi ý xử lý.
 
 Góp ý, báo lỗi hoặc đề xuất tính năng: **tongduoctuvien@gmail.com**
+
+Bạn cũng có thể gửi góp ý ngay trong app qua menu Trợ giúp. Thư mở trong app Mail của bạn; SysTidy không tự gửi gì.
 
 - **Chọn thư mục Home:** app App Store chạy trong sandbox, cần bạn chọn thư mục Home một lần để đo cache và log.
 - **Mail, Tin nhắn, Thùng rác:** cần cấp quyền Truy cập toàn bộ ổ đĩa (không bắt buộc).
